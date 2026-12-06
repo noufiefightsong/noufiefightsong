@@ -10,6 +10,7 @@
 - 🕯️ 5teen & an aspiring comp sci student
 - ♑☀ & ♈☾+↑
 - 🕷️ lowkey a complete beginner so far
+(like im genuinely just using stuff i learned in school 😭)
 
 ---
 
